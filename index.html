@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Latihan Pertama</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <div class="logo">
+        <img src="assets/logo.png" alt="Logo" />
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Our Profile</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#message">Message Us</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <img src="assets/2693.jpg" alt="Banner" />
+      <div class="hero-text">
+        <h1 id="welcome-text">Hi, Welcome To Website</h1>
+        <p>Ini adalah website latihan pertama</p>
+      </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile">
+      <h2>Our Profile</h2>
+      <p>
+        Kami adalah perusahaan teknologi yang berfokus pada inovasi digital dan pengembangan solusi berbasis teknologi yang relevan dengan kebutuhan masyarakat modern. Dengan menggabungkan keahlian di bidang teknologi informasi, desain digital, dan analisis data, kami berkomitmen untuk menghadirkan produk dan layanan yang tidak hanya efisien, tetapi juga memberikan dampak sosial yang positif.
+      </p>
+
+      <div class="vision-mission">
+        <div>
+          <h3>Vision</h3>
+          <p>
+            Menjadi perusahaan teknologi terdepan di Indonesia yang mendorong kemajuan digital secara berkelanjutan, menciptakan inovasi yang relevan dengan kebutuhan masa depan, serta memberikan kontribusi nyata bagi kemajuan masyarakat dan bangsa.
+          </p>
+        </div>
+        <div>
+          <h3>Mission</h3>
+          <ul>
+            <li>
+              Mengembangkan produk dan layanan digital yang bermanfaat, inovatif, dan berorientasi pada kebutuhan pengguna.
+            </li>
+            <li>
+              Mendukung percepatan transformasi digital di berbagai sektor melalui solusi yang adaptif dan berdaya saing tinggi.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Headquarter -->
+    <section class="headquarter">
+      <h2>Our Headquarter</h2>
+      <div class="cities">
+        <div class="city">
+          <div class="city-circle">
+            <img src="assets/jakarta.png" alt="Jakarta" />
+          </div>
+          <p>Jakarta</p>
+        </div>
+
+        <div class="city">
+          <div class="city-circle">
+            <img src="assets/bandung.png" alt="Bandung" />
+          </div>
+          <p>Bandung</p>
+        </div>
+
+        <div class="city">
+          <div class="city-circle">
+            <img src="assets/surabaya.png" alt="Surabaya" />
+          </div>
+          <p>Surabaya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <h2>Portfolio</h2>
+      <div class="portfolio-items">
+        <div class="portfolio-item">
+          <img src="assets/portofolio1.png" alt="Portfolio 1">
+        </div>
+        <div class="portfolio-item">
+          <img src="assets/portofolio2.png" alt="Portfolio 2">
+        </div>
+        <div class="portfolio-item">
+          <img src="assets/portofolio3.png" alt="Portfolio 3">
+        </div>
+      </div>
+    </section>
+
+    <!-- Message Us -->
+    <section id="message" class="message-section">
+      <h2>Message Us</h2>
+      <div class="message-container">
+        <form id="messageForm">
+          <div class="form-group">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="birth">Tanggal Lahir:</label>
+            <input type="date" id="birth" required />
+          </div>
+
+          <div class="form-group">
+            <label>Jenis Kelamin:</label>
+            <div class="radio-group">
+              <label><input type="radio" name="gender" value="Laki-laki" required /> Laki-laki</label>
+              <label><input type="radio" name="gender" value="Perempuan" required /> Perempuan</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Pesan:</label>
+            <textarea id="message" required></textarea>
+          </div>
+
+          <button type="submit">Submit</button>
+        </form>
+
+        <div id="preview" class="empty">
+          <p>Belum ada pesan yang dikirim</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>Created By RevoU</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
